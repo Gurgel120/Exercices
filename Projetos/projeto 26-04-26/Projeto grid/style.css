@@ -1,0 +1,69 @@
+:root{
+    font-size: 62.5%;
+    --size-1 :0.4rem;
+    --size-2 :0.6rem;
+    --size-3 :0.8rem;
+    --size-4 :1.2rem;
+    --size-5 :1.6rem;
+    --size-6 :2.4rem;
+    --size-7 :3.6rem;
+    --size-8 :4.8rem;
+    --size-9 :6rem;
+    --size-10 :7.2rem;
+    --size-11 :8.6rem;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(20rem, 1fr));
+    gap: var(--size-7);
+}
+.card{
+    margin: 0;
+    border: 2px solid black;
+    padding: var(--size-6);
+}
+.card__imagem{
+    width: 100%;
+}
+.card__titulo{
+    font-family: sans-serif;
+    font-size: var(--size-6);
+    margin: 0;
+    margin-bottom: var(--size-2);
+}
+.card__descricao{
+    font-family: sans-serif;
+    font-size: var(--size-4);
+    margin:0;
+    margin-bottom: var(--size-4);
+}
+.card__preco{
+    font-family: sans-serif;
+    font-size: var(--size-5);
+    width: fit-content;
+}
+.card__compra{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: var(--size-3);
+}
+.card__botao{
+    padding: var(--size-4);
+    font-family: sans-serif;
+    transition: background-color 0.2s,color 0.2s;
+    border: 1px solid black;
+    text-decoration: none;
+    font-size: var(--size-5);
+    color: black;
+    font-family: sans-serif;
+    background: lightgray;
+    justify-self: end;
+
+}
+.card__botao:hover{
+    background-color: green;
+    color: white;
+}
+

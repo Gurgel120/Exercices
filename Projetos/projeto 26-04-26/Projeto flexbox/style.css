@@ -1,0 +1,83 @@
+:root{
+    font-size: 62.5%;
+    --size-0 :0.6rem;
+    --size-1 :0.8rem;
+    --size-2 :1.2rem;
+    --size-3 :1.6rem;
+    --size-4 :2.4rem;
+    --size-5 :3.6rem;
+    --size-6 :4.8rem;
+    --size-7 :7.2rem;
+}
+
+.menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 5rem;
+    flex-wrap:wrap;
+    margin-top: var(--size-1);
+}
+.menu__produtos{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    min-width: 20rem;
+    padding-bottom: 2rem ;
+    flex: 1 1 20rem;
+}
+.menu__imagem{
+    width: 100%;
+}
+.menu__nome{
+    font-family: sans-serif;
+    margin: 0;
+    font-size: var(--size-4);
+    margin-bottom: var(--size-1)
+}
+.menu__descricao{
+    font-family: sans-serif;
+    font-size: var(--size-2);
+    margin: 0;
+}
+
+.navegacao{
+    display: flex;
+    justify-content: space-between;
+    max-width: 100%;
+    background-color: bisque;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    padding: var(--size-2);
+    gap: var(--size-2);
+}
+.navegacao__menu{
+    display: flex;
+    gap: var(--size-1);
+    flex-wrap: wrap;
+}
+.navegacao__texto{
+text-decoration: none;
+color: aliceblue;
+font-family: sans-serif;
+font-size: var(--size-4);
+background-color: burlywood;
+transition: background-color 0.2s, color 0.2s;
+padding: var(--size-1) var(--size-2);
+}
+.navegacao__texto:hover{
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+}
+
+
+
+
+
+
+
+
+

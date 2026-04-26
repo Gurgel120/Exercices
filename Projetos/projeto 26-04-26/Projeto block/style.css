@@ -1,0 +1,152 @@
+:root{
+    font-size: 62.5%;
+    --space-1 :0.4rem;
+    --space-2 : 0.8rem;
+    --space-2_5: 1.2rem;
+    --space-3 :1.6rem;
+    --space-4 :2.4rem;
+    --space-5 :3.2rem;
+    --space-6 :6.4rem;
+    --cores-preto-claro : rgba(0, 0, 0, 0.219);
+    --cores-azul-selecao : rgba(120, 181, 252, 0.877);
+}
+
+.caixa{
+    background-color: gray;
+    padding: var(--space-3);
+    border: 2px solid black;
+    width: 60rem;
+    margin: 0 0 var(--space-5) 0;
+}
+
+.caixa__titulo{
+    font-size: var(--space-4);
+    font-family: sans-serif;
+    margin-bottom: var(--space-2);
+}
+.caixa__texto{
+    font-size: var(--space-3);
+    font-family: sans-serif;
+}
+.botao{
+    border: 2px solid black;
+    border-radius: 0.6rem;
+    width: fit-content;
+    background-color: papayawhip;
+}
+.botao:hover{
+    background-color: lightblue;
+}
+.botao__texto{
+    font-size: var(--space-3);
+    margin: auto;
+    font-family: sans-serif;
+    font-style: normal;
+    text-decoration: none;
+}
+
+.card{
+    margin-top: 4rem;
+    border: 2px solid black;
+    width: 20rem;
+    background-color: blanchedalmond;
+}
+.card__produto{
+    font-size: var(--space-4);
+    font-family: sans-serif;
+    margin: 0 0 0 0;
+    margin-bottom: var(--space-1);
+}
+.card__preco{
+    font-size: var(--space-3);
+    margin: 0;
+    margin-bottom: var(--space-2);
+    font-family: sans-serif;
+}
+.card__botao{
+    background-color: lightgreen;
+    font-family: sans-serif;
+    font-size: var(--space-3);
+    padding: var(--space-1) var(--space-2);
+    border: 1px solid black;
+    width: 100%;
+    cursor: pointer;
+}
+.card__botao:hover{
+    background-color: green;
+}
+
+.menu{
+    margin-top: 5rem;
+    width: fit-content;
+    background-color: antiquewhite;
+    padding: var(--space-2);
+    border: 2px solid black;
+    border-radius: var(--space-1);
+}
+.menu__item{
+    display: block;
+    font-family: sans-serif;
+    font-size: var(--space-3);
+    border: 1px solid var(--cores-preto-claro);
+    padding: var(--space-1);
+    margin-bottom: var(--space-1);
+    text-decoration: none;
+    color: black;
+    transition: background-color 0.2s;
+}
+.menu__item:last-child{
+    margin-bottom: 0;
+}
+.menu__item:hover{
+    background-color: var(--cores-azul-selecao);
+    cursor: pointer;
+}
+
+.perfil{
+    border: 2px solid black;
+    width: 20rem ;
+    margin: 5rem auto;
+    padding: var(--space-4);
+}
+.perfil__nome{
+    margin: 0;
+    margin-bottom: var(--space-3);
+    font-size: var(--space-3);
+}
+.perfil__cargo{
+    margin: 0;
+    font-size: var(--space-3);
+
+}
+.produto{
+    margin: 0 auto var(--space-2);
+    width: 20rem;
+    padding: var(--space-2);
+    padding-bottom: 2rem;
+    border: 2px solid black;
+}
+.produto__titulo{
+    font-size: var(--space-4);
+    font-family: sans-serif;
+    margin: 0;
+    margin-bottom: var(--space-1);
+
+}
+.produto__descricao{
+    font-size: var(--space-2_5);
+    font-family: sans-serif;
+    margin: 0;
+    margin-bottom: var(--space-1);
+    
+}
+.produto__imagem{
+    width: 100%;
+}
+.produto:last-child{
+    margin: 0 auto 0;
+}
+.produto--destaque{
+    border-color: red;
+    background-color: #fff3cd;
+}
