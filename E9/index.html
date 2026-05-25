@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <h1>MEU SITE</h1>
+
+    <input class="tarefa" type="text">
+
+    <button class="adicionar">
+        Adicionar
+    </button>
+
+    <div class="tarefa__container">
+
+        <div>
+
+            <p class="contador contador--pendentes">
+                Pendentes: 0
+            </p>
+
+            <p class="tarefa__texto tarefa__texto--pendentes">
+                Tarefas Pendentes
+            </p>
+
+            <ul class="lista lista--pendentes"></ul>
+
+        </div>
+
+        <div>
+
+            <p class="contador contador--concluidas">
+                Concluídas: 0
+            </p>
+
+            <p class="tarefa__texto tarefa__texto--concluidas">
+                Tarefas Concluídas
+            </p>
+
+            <ul class="lista lista--concluidas"></ul>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

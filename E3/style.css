@@ -1,0 +1,105 @@
+:root{
+    font-size: 62.5%;
+    --size-ssm: 0.8rem;
+    --size-sm: 1.6rem;
+    --size-smd: 2.4rem;
+    --size-md: 3.2rem;
+    --size-bg: 4.6rem;
+    --size-bgg: 6.2rem;
+    --size-xg: 7.4rem;
+    --size-xgg: 8.6rem;
+    --size-xxg: 9.8rem;
+}
+
+*{
+    margin:0;
+    padding: 0;
+}
+.nav__container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: var(--size-sm);
+    border: 2px solid black;
+    width: max-content;
+    gap: var(--size-smd);
+    width: 100%;
+}
+nav{
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--size-smd);
+width: 100%;
+}
+.nav__link{
+    text-align: center;
+    font-size: var(--size-smd);
+    font-family: sans-serif;
+    text-decoration: none;
+    color: black;
+    background-color: gray;
+    padding: var(--size-sm);
+    transition: background-color 0.5s, color 0.5s;
+    width: 100%;
+}
+.nav__link:hover{
+    cursor: pointer;
+color: white;
+}
+.button__container{
+    display: flex;
+width: 100%;
+    
+}
+.button{
+    font-size: var(--size-smd);
+    padding: var(--size-ssm) var(--size-sm);
+    transition: background-color 0.5s, color 0.5s;
+    width: 100%;
+}
+.button:hover{
+    cursor: pointer;
+    background-color: gray;
+    color: white;
+}
+.logo{
+    align-self: flex-start;
+
+}
+.logo__imagem{
+    width: 20rem;
+    height: 10rem;
+}
+@media screen and (max-width:890px) {
+    :root{
+        font-size: 50%;
+    }
+}
+@media screen and (min-width: 890px) {
+    .nav__container{
+        padding: var(--size-sm);
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between; 
+        width: 100%;
+    }    
+    .nav__link{
+        width: fit-content;
+    }
+    nav{
+        width: 100%;
+        justify-content: flex-start;
+        align-items: flex-start;
+        flex-direction: row;
+    }
+    .button__container{
+        width: 100%;
+        margin-right: 10rem;
+    }
+    .button{
+        width: 100%;
+    }   
+}
